@@ -1,0 +1,188 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "redirect 302": {
+                "name": "redirect 302",
+                "path": "::redirect 302",
+                "id": "810f33cc154e90127414e428c3a91e82",
+                "passes": 106536,
+                "fails": 0
+            },
+            "criado 201": {
+                "id": "59a9b70a811681a13d221a6db7434d6c",
+                "passes": 27051,
+                "fails": 0,
+                "name": "criado 201",
+                "path": "::criado 201"
+            }
+        }
+    },
+    "metrics": {
+        "vus_max": {
+            "value": 150,
+            "min": 150,
+            "max": 150
+        },
+        "vus": {
+            "min": 0,
+            "max": 150,
+            "value": 1
+        },
+        "iterations": {
+            "rate": 221.44437047920036,
+            "count": 133587
+        },
+        "http_req_tls_handshaking": {
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_receiving": {
+            "p(90)": 0.3949320000000002,
+            "p(95)": 0.6783623999999999,
+            "avg": 0.2104030742758398,
+            "min": 0.027224,
+            "med": 0.112792,
+            "max": 20.916946
+        },
+        "http_req_waiting": {
+            "avg": 245.55234783608643,
+            "min": 55.013584,
+            "med": 192.687446,
+            "max": 2926.566738,
+            "p(90)": 485.7372254000001,
+            "p(95)": 594.4533621999998
+        },
+        "data_sent": {
+            "count": 13428036,
+            "rate": 22259.37388212955
+        },
+        "http_req_sending": {
+            "min": 0.008904,
+            "med": 0.03033,
+            "max": 5.839046,
+            "p(90)": 0.06968640000000005,
+            "p(95)": 0.10491079999999997,
+            "avg": 0.04999872898972558
+        },
+        "http_req_failed": {
+            "fails": 133637,
+            "passes": 0,
+            "value": 0
+        },
+        "http_req_connecting": {
+            "p(95)": 0,
+            "avg": 0.007334503071754079,
+            "min": 0,
+            "med": 0,
+            "max": 6.992499,
+            "p(90)": 0
+        },
+        "iteration_duration": {
+            "p(90)": 486.5221696000001,
+            "p(95)": 595.1849258,
+            "avg": 246.26655312769174,
+            "min": 55.223894,
+            "med": 193.490239,
+            "max": 2927.457536
+        },
+        "http_reqs": {
+            "count": 133637,
+            "rate": 221.527254431411
+        },
+        "http_req_duration": {
+            "med": 192.96607,
+            "max": 2926.706253,
+            "p(90)": 486.087548,
+            "p(95)": 594.696881,
+            "avg": 245.8127496393514,
+            "min": 55.083523
+        },
+        "http_req_duration{expected_response:true}": {
+            "max": 2926.706253,
+            "p(90)": 486.087548,
+            "p(95)": 594.696881,
+            "avg": 245.8127496393514,
+            "min": 55.083523,
+            "med": 192.96607
+        },
+        "data_received": {
+            "rate": 34335.956931471235,
+            "count": 20713272
+        },
+        "checks": {
+            "passes": 133587,
+            "fails": 0,
+            "value": 1
+        },
+        "http_req_blocked": {
+            "min": 0.002776,
+            "med": 0.008009,
+            "max": 7.132019,
+            "p(90)": 0.012652400000000008,
+            "p(95)": 0.02350079999999999,
+            "avg": 0.02261074975493286
+        }
+    },
+    "setup_data": {
+        "codes": [
+            "jSoZpmz",
+            "PDt12Li",
+            "cHIUHJh",
+            "BOHauW5",
+            "G0HdzJs",
+            "f13W9XE",
+            "cDB79bi",
+            "16gm2iH",
+            "0siU194",
+            "JbGr7Bp",
+            "uaopxun",
+            "99DwHQb",
+            "HM30eoz",
+            "Rb7ZKNM",
+            "Xi8sSWz",
+            "pOqrFKd",
+            "GjPmZzE",
+            "HlfIzJb",
+            "b7lfjKZ",
+            "Z8YyZDm",
+            "hOLuRnb",
+            "tWeUlpA",
+            "mntOL39",
+            "lauX48n",
+            "8I4vLw0",
+            "TKekh2P",
+            "yYhIdhQ",
+            "BDPlysE",
+            "jfSfyWc",
+            "8xEPjpB",
+            "a7cOcmx",
+            "PpAaEew",
+            "4CkAEji",
+            "oqjAGFc",
+            "Ahucqge",
+            "VbzNBWx",
+            "PgN2f3e",
+            "eiI3YCL",
+            "9PmGjUH",
+            "ssb4Eq4",
+            "wrrcHVl",
+            "NdkflOl",
+            "QHan6QK",
+            "ykRQLpK",
+            "uYfBAUk",
+            "BBo6s3b",
+            "tNekC6A",
+            "RBInAQH",
+            "ugPrsc5",
+            "c7cDG67"
+        ]
+    }
+}
