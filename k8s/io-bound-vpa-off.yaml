@@ -1,0 +1,12 @@
+apiVersion: autoscaling.k8s.io/v1
+kind: VerticalPodAutoscaler
+metadata:
+  name: io-bound-vpa-off
+  namespace: poi
+spec:
+  targetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: io-bound
+  updatePolicy:
+    updateMode: "Off"
